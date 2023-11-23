@@ -9,8 +9,11 @@ Nous allons montrer ici quelques captures d'écran de l'application Web KIOSQUE 
 Cette page nous redonne les informations sur le matériel et nous permets de les modifier. Nous devons aussi indiquer les informations concernant l'emprunt.<br>
 3. Nous demandons les informations d'emprunt à l'étudiant ( son nom, son prénom, la date de retour d'emprunt souhaitée etc...) et nous les renseignons : <br>
 ![image](https://github.com/rkaawkaa/GestionStock-Front/assets/88223901/ff5be8a1-eebb-4514-9991-0f6034bcdd3e)<br>
+
 Celui-ci s'appelle DUPONT Jean. Il est connu de notre base de donnée et est en DUT 1ère année. Il souhaite emprunter le macbook seulement pour le weekend et le rendre lundi 13 mars. <br>
+
 4. Nous confirmons l'emprunt en cliquant sur Confirmer. La requète est traitée et nous arrivons à nouveau sur la page d'accueil, avec nos tableaux qui ont bien été mis à jour :<br>
+
 ![image](https://github.com/rkaawkaa/GestionStock-Front/assets/88223901/f181a86d-969f-4c21-90a3-813a15b0d99a)<br>
 ![image](https://github.com/rkaawkaa/GestionStock-Front/assets/88223901/0d566a90-a281-4c69-84d7-d8a3ae8784b2)<br>
 5. Nous sommes lundi 13 mars et DUPONT Jean nous ramène le matériel en mauvais état. Nous cliquons sur le bouton Retour pour ce matériel. Nous arrivons sur la page de retour d'emprunt: <br>
