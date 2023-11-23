@@ -23,5 +23,6 @@ Nous avons les informations concernant l'emprunt ainsi que la possibilité de mo
 7. Nous confirmons le retour d'emprunt avec la modification des données. Un toast nous indique que la requète a bien été traité, et nous retournons sur la page d'accueil, avec les tableaux mis à jour. Nous pouvons voir notre matériel désormais dans le tableau des matériels en attente : <br>
 ![image](https://github.com/rkaawkaa/GestionStock-Front/assets/88223901/fefba68e-d603-42a0-a07f-8fe63116f47d) <br>
 ![image](https://github.com/rkaawkaa/GestionStock-Front/assets/88223901/5b3bc91c-3e7d-4a49-be6c-23db78061321) <br>
+![image](https://github.com/rkaawkaa/GestionStock-Front/assets/88223901/5127cb73-53b0-4e49-addf-aecb68f0f9f1) <br>
 Ceux-ci sont triés selon la date de rendu. <br><br><br>
 **Retour à la page Home en cliquant [ici](home)**
