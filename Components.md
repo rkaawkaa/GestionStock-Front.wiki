@@ -17,4 +17,5 @@ Par exemple, concernant le composant MUIInput, il contient ces props permettant 
 7.isNecessary: un booléen optionnel qui indique si le champ de saisie est obligatoire ou non.<br><br>
 Ces props permettent de personnaliser l'apparence et le comportement du champ de saisie en fonction des besoins de l'application, et de déclencher des actions spécifiques lorsque l'utilisateur interagit avec le champ de saisie.
 <br><br>
+
 **Retour à la page Home en cliquant [ici](home)**
