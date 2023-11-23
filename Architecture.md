@@ -12,7 +12,7 @@ Le projet est décomposé en plusieurs dossiers :
 A la racine se trouve simplement les fichiers de setup, ainsi que les fichiers App.tsx, Index.tsx et leurs fichiers css respectifs. 
 
 Dans le fichier App.tsx, nous indiquons simplement les différents routes et indiquons que celle par défaut est "Home": 
-![image](uploads/b3f7040d46dd37fed2d05e33a8940301/image.png)
+![image](https://github.com/rkaawkaa/GestionStock-Front/assets/88223901/57a2a5e6-08b8-402c-8beb-ca4a00138a30)
 
 
 Le dossier **api** est le lieu où est répertoriée toutes les fonctions faisant des appels API GET. <br>
